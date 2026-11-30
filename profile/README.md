@@ -1,4 +1,4 @@
-## Halium-based linux distributions on Xiaomi Redmi Note 10 Pro (sweet)
+## Welcome ヾ(•ω•`)o
 
 This project aims to bring Linux distributions based on [Halium](https://halium.org/) to the Xiaomi Redmi Note 10 Pro
 

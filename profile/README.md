@@ -9,6 +9,7 @@ This project aims to bring Linux distributions based on [Halium](https://halium.
 - **Specifications**: [GSMArena.com](https://www.gsmarena.com/xiaomi_redmi_note_10_pro-10662.php)
 - **Android base**: `LineageOS 20 (Android 13)`
 - **Halium version**: `13`
+- **Kernel version**: `4.14`
 
 ### Target distributions
 - Droidian
